@@ -1,0 +1,27 @@
+{
+  "kind": "catalog_plan",
+  "catalog": {
+    "schema_version": 1,
+    "fresh": true,
+    "authority": "internal_fixture",
+    "build_id": "fixture-build-1",
+    "process_id": 101,
+    "session_id": "fixture-session-1",
+    "generation_id": "catalog-1",
+    "cards": [
+      {"domain": "example-domain", "phase": "active", "identity_verified": true}
+    ],
+    "active_domains": ["example-domain"]
+  },
+  "states": {
+    "example-domain": {
+      "fresh": true,
+      "build_id": "fixture-build-1",
+      "process_id": 101,
+      "session_id": "fixture-session-1",
+      "generation_id": "catalog-1",
+      "status": "pending"
+    }
+  }
+}
+

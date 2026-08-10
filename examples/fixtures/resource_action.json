@@ -1,0 +1,41 @@
+{
+  "kind": "resource_action",
+  "route_id": "fixture.action.consume",
+  "candidate_sha256": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+  "business_key": "fixture-domain/item-1",
+  "deltas": [
+    {"field": "/inventory/energy", "expected_delta": -1}
+  ],
+  "evidence": {
+    "schema_version": 1,
+    "evidence_kind": "resource_action",
+    "route_id": "fixture.action.consume",
+    "candidate_sha256": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "status": "verified",
+    "business_key": "fixture-domain/item-1",
+    "action_call_count": 1,
+    "retry_count": 0,
+    "mutation_boundary_crossed": true,
+    "outcome_known": true,
+    "before": {
+      "build_id": "fixture-build-1",
+      "process_id": 101,
+      "session_id": "fixture-session-1",
+      "generation_id": "action-session-1",
+      "fresh": true,
+      "business_key": "fixture-domain/item-1",
+      "object_identity": "object-1",
+      "fields": {"inventory": {"energy": 42}}
+    },
+    "after": {
+      "build_id": "fixture-build-1",
+      "process_id": 101,
+      "session_id": "fixture-session-1",
+      "generation_id": "action-session-1",
+      "fresh": true,
+      "business_key": "fixture-domain/item-1",
+      "object_identity": "object-1",
+      "fields": {"inventory": {"energy": 41}}
+    }
+  }
+}

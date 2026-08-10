@@ -1,0 +1,28 @@
+{
+  "kind": "read_only_probe",
+  "route_id": "fixture.read-only.energy",
+  "candidate_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "required_fields": ["/energy/current", "/ledger/pending"],
+  "evidence": {
+    "schema_version": 1,
+    "evidence_kind": "read_only_probe",
+    "route_id": "fixture.read-only.energy",
+    "candidate_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "status": "verified",
+    "cold_start_count": 1,
+    "probe_round_count": 1,
+    "action_call_count": 0,
+    "observation": {
+      "build_id": "fixture-build-1",
+      "process_id": 101,
+      "session_id": "fixture-session-1",
+      "generation_id": "read-1",
+      "fresh": true,
+      "fields": {
+        "energy": {"current": 42},
+        "ledger": {"pending": false}
+      }
+    }
+  }
+}
+
