@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import sys
 from typing import Any
 
 from .acceptance import validate_document
@@ -25,10 +26,13 @@ def _report(document: dict[str, Any]) -> dict[str, Any]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    arguments = list(sys.argv[1:] if argv is None else argv)
+    if arguments and arguments[0] == "validate":
+        arguments.pop(0)
     parser = argparse.ArgumentParser(description="Validate an offline research fixture.")
     parser.add_argument("input", type=Path, help="JSON fixture to validate")
     parser.add_argument("--output", type=Path, help="Optional JSON report path")
-    args = parser.parse_args(argv)
+    args = parser.parse_args(arguments)
     try:
         result = _report(_load(args.input))
     except (OSError, json.JSONDecodeError, ValueError) as exc:
@@ -45,4 +49,3 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
